@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Joaquín Zapata. Hablemos.">
+  <meta property="og:title" content="Joaquín Zapata — Hablemos">
+  <meta property="og:description" content="Una conversación puede ser el principio.">
+  <meta property="og:type" content="website">
+  <title>Joaquín Zapata — Hablemos</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --paper: #f5f2eb;
+      --ink: #171714;
+      --muted: #706e67;
+      --line: rgba(23, 23, 20, .16);
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      min-height: 100%;
+      background: var(--paper);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100svh;
+      margin: 0;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(255,255,255,.72), transparent 38rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      padding:
+        max(24px, var(--safe-top))
+        max(22px, var(--safe-right))
+        max(20px, var(--safe-bottom))
+        max(22px, var(--safe-left));
+    }
+
+    .signature {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .door {
+      width: min(100%, 720px);
+      margin: auto;
+      padding: 9vh 0 7vh;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(58px, 18vw, 136px);
+      font-weight: 400;
+      letter-spacing: -.065em;
+      line-height: .88;
+    }
+
+    .whatsapp {
+      width: min(100%, 390px);
+      min-height: 64px;
+      margin: clamp(42px, 9vh, 88px) auto 0;
+      padding: 0 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .035em;
+      line-height: 1.1;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: transform .18s ease, background .18s ease, color .18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .whatsapp svg {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 auto;
+      fill: currentColor;
+    }
+
+    .whatsapp:active { transform: scale(.975); }
+
+    .whatsapp:focus-visible {
+      outline: 3px solid rgba(23, 23, 20, .22);
+      outline-offset: 5px;
+    }
+
+    footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    @media (hover: hover) {
+      .whatsapp:hover {
+        background: transparent;
+        color: var(--ink);
+        transform: translateY(-2px);
+      }
+    }
+
+    @media (max-width: 420px) {
+      main {
+        padding-left: max(18px, var(--safe-left));
+        padding-right: max(18px, var(--safe-right));
+      }
+
+      .door { padding-top: 7vh; }
+
+      .whatsapp {
+        min-height: 62px;
+        font-size: 14px;
+      }
+
+      footer span:last-child { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .whatsapp { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="signature">Joaquín Zapata</p>
+
+    <section class="door" aria-labelledby="title">
+      <h1 id="title">Hablemos.</h1>
+      <a class="whatsapp" id="whatsapp" href="#" rel="noopener noreferrer" aria-label="Escribir a Joaquín Zapata por WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M19.11 17.21c-.46-.23-2.72-1.34-3.14-1.49-.42-.15-.72-.23-1.03.23-.3.46-1.18 1.49-1.45 1.8-.27.3-.53.34-.99.11-.46-.23-1.93-.71-3.67-2.27-1.36-1.21-2.27-2.71-2.54-3.17-.27-.46-.03-.71.2-.94.21-.2.46-.53.69-.8.23-.27.3-.46.46-.76.15-.3.08-.57-.04-.8-.11-.23-1.03-2.48-1.41-3.4-.37-.89-.75-.77-1.03-.78h-.88c-.3 0-.8.11-1.22.57-.42.46-1.6 1.56-1.6 3.81s1.64 4.42 1.87 4.73c.23.3 3.22 4.92 7.8 6.9 1.09.47 1.94.75 2.6.96 1.09.35 2.09.3 2.88.18.88-.13 2.72-1.11 3.1-2.18.38-1.07.38-1.98.27-2.18-.11-.19-.42-.3-.88-.53zM16.04 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.47 1.7 6.42L3.13 29l6.73-1.77A12.76 12.76 0 0 0 16.04 28.8c7.06 0 12.8-5.74 12.8-12.8S23.1 3.2 16.04 3.2zm0 23.44c-2.03 0-4.02-.55-5.75-1.58l-.41-.24-3.99 1.05 1.06-3.89-.27-.42A10.58 10.58 0 0 1 5.4 16c0-5.87 4.78-10.64 10.64-10.64S26.68 10.13 26.68 16s-4.77 10.64-10.64 10.64z"/></svg>
+        <span>Escribirme por WhatsApp</span>
+      </a>
+    </section>
+
+    <footer aria-label="Información legal">
+      <span>Palma · Desde 1998</span>
+      <span>© <span id="year"></span> Joaquín Zapata</span>
+    </footer>
+  </main>
+
+  <script>
+    // Sustituir únicamente esta cifra por el número completo, con prefijo de país y sin espacios.
+    const WHATSAPP_NUMBER = "34600000000";
+    const MESSAGE = "Hola, Joaquín. He llegado hasta aquí y creo que deberíamos hablar.";
+
+    const link = document.getElementById("whatsapp");
+    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(MESSAGE)}`;
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

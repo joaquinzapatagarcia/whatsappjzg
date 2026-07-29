@@ -2,21 +2,15 @@
 
 Puerta digital mínima de Joaquín Zapata: una sola página, una sola acción, WhatsApp.
 
-## Configuración necesaria
+## Enlace activo
 
-En `index.html`, sustituye esta línea:
+La puerta dirige a:
 
-```js
-const WHATSAPP_NUMBER = "34600000000";
+```text
+https://wa.me/34605935020
 ```
 
-por el número real completo, con prefijo internacional y sin `+`, espacios ni guiones. Ejemplo de formato español:
-
-```js
-const WHATSAPP_NUMBER = "34612345678";
-```
-
-El mensaje inicial también se puede cambiar en la constante `MESSAGE`.
+El mensaje inicial está definido en la constante `MESSAGE` de `index.html`.
 
 ## Publicación con GitHub Pages
 

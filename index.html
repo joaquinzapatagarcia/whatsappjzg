@@ -118,6 +118,26 @@
       outline-offset: 5px;
     }
 
+    .email-option { margin: 10px 0 0; }
+
+    .email-option a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 8px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.35;
+      text-underline-offset: .2em;
+    }
+
+    .email-option a:hover { color: var(--ink); }
+
+    .email-option a:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
     footer {
       display: flex;
       align-items: flex-end;
@@ -175,6 +195,7 @@
       <a class="whatsapp" id="whatsapp" href="https://wa.me/34605935020" rel="noopener noreferrer" aria-label="Escribir a Joaquín Zapata por WhatsApp">
         <span>Escribirme por WhatsApp</span>
       </a>
+      <p class="email-option"><a href="mailto:joaquinzapata@gmail.com?subject=Sesiones%20en%20Despacho">Prefiero escribir por correo</a></p>
     </section>
 
     <footer aria-label="Información legal">
